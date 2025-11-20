@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<DOCUMENT type="Advanced Installer" CreateVersion="7.3.1" version="7.3.1" modules="professional" RootPath="." Language="en">
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiPropsComponent">
+    <ROW Property="AI_MINDOTNETVERSION" MultiBuildValue="DefaultBuild:3.5" ValueLocId="-"/>
+    <ROW Property="AI_SERVAL_TYPE" Value="0"/>
+    <ROW Property="ALLUSERS" Value="2"/>
+    <ROW Property="ARPCOMMENTS" Value="This installer database contains the logic and data required to install [|ProductName]." ValueLocId="*"/>
+    <ROW Property="BannerBitmap" MultiBuildValue="DefaultBuild:style2blue_banner.jpg" Type="1"/>
+    <ROW Property="DialogBitmap" MultiBuildValue="DefaultBuild:style7blue_dialog.jpg" Type="1"/>
+    <ROW Property="Manufacturer" Value="Industrial Automation" ValueLocId="*"/>
+    <ROW Property="PIDTemplate" Value="&lt;###-###&gt;"/>
+    <ROW Property="ProductCode" Value="1033:{EF9391AA-A5CF-44A9-BF1D-C41EE14B841F} " Type="16"/>
+    <ROW Property="ProductLanguage" Value="1033"/>
+    <ROW Property="ProductName" Value="Truck Scale" ValueLocId="*"/>
+    <ROW Property="ProductVersion" Value="1.0.0"/>
+    <ROW Property="SecureCustomProperties" Value="OLDPRODUCTS;AI_NEWERPRODUCTFOUND"/>
+    <ROW Property="UpgradeCode" Value="{B19CC77F-81D3-4017-A005-D246B7CD0E54}"/>
+    <ROW Property="WIMinVersion" MultiBuildValue="DefaultBuild:2.0" ValueLocId="-"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiDirsComponent">
+    <ROW Directory="APPDIR" Directory_Parent="TARGETDIR" DefaultDir="APPDIR:." IsPseudoRoot="1"/>
+    <ROW Directory="TARGETDIR" DefaultDir="SourceDir"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiCompsComponent">
+    <ROW Component="CrystalDecisions.CrystalReports.Engine.dll" ComponentId="{17FBA159-ED50-4BA0-B580-796A344622E4}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.CrystalReports.Engine.dll"/>
+    <ROW Component="CrystalDecisions.Data.AdoDotNetInterop.dll" ComponentId="{2B865BF1-B78B-42C8-828D-858140E6F842}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.Data.AdoDotNetInterop.dll"/>
+    <ROW Component="CrystalDecisions.Enterprise.Framework.dll" ComponentId="{5D8C192E-037C-4BE1-9DE7-1A2D8A02E11A}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.Enterprise.Framework.dll"/>
+    <ROW Component="CrystalDecisions.Enterprise.InfoStore.dll" ComponentId="{0C96F0B0-5C09-4E5B-8555-61775957AAD5}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.Enterprise.InfoStore.dll"/>
+    <ROW Component="CrystalDecisions.ReportSource.dll" ComponentId="{F96AC747-FAC7-4DC7-97D9-8551F8E0EEE9}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.ReportSource.dll"/>
+    <ROW Component="CrystalDecisions.Shared.dll" ComponentId="{F3D2762F-F9EE-4799-B39C-B54F2ECC938D}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.Shared.dll"/>
+    <ROW Component="CrystalDecisions.Web.dll" ComponentId="{D9E89928-54D6-4785-8306-3DB34A7E8CA2}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.Web.dll"/>
+    <ROW Component="CrystalDecisions.Windows.Forms.dll" ComponentId="{60C382BD-7B4C-40CA-AD73-167891CE9EBA}" Directory_="APPDIR" Attributes="0" KeyPath="CrystalDecisions.Windows.Forms.dll"/>
+    <ROW Component="NET_Framework_3.5_S" ComponentId="{5C334AA8-D56B-408A-AC5F-6756F68E6628}" Directory_="APPDIR" Attributes="4" KeyPath="NET_Framework_3.5_S"/>
+    <ROW Component="System.Configuration.dll" ComponentId="{4E89F506-528A-45BA-BF03-486629DF752F}" Directory_="APPDIR" Attributes="0" KeyPath="System.Configuration.dll"/>
+    <ROW Component="System.Core.dll" ComponentId="{81BDB324-EE7B-47D2-867F-7B82E5739D0B}" Directory_="APPDIR" Attributes="0" KeyPath="System.Core.dll"/>
+    <ROW Component="System.Data.DataSetExtensions.dll" ComponentId="{22FE1A9E-885D-4201-901D-1BCA56E03474}" Directory_="APPDIR" Attributes="0" KeyPath="System.Data.DataSetExtensions.dll"/>
+    <ROW Component="System.Data.dll" ComponentId="{0549FDBC-AF61-44E0-8A7C-708D17CC63FD}" Directory_="APPDIR" Attributes="0" KeyPath="System.Data.dll"/>
+    <ROW Component="System.Deployment.dll" ComponentId="{60103EC9-3DB7-4968-97D0-91EB2CE3C4DC}" Directory_="APPDIR" Attributes="0" KeyPath="System.Deployment.dll"/>
+    <ROW Component="System.Drawing.dll" ComponentId="{F00CC926-8043-4A8D-B840-1B4200DFE408}" Directory_="APPDIR" Attributes="0" KeyPath="System.Drawing.dll"/>
+    <ROW Component="System.Web.Extensions.dll" ComponentId="{997607B7-E0E8-407F-98C3-B66BEEC9DBAC}" Directory_="APPDIR" Attributes="0" KeyPath="System.Web.Extensions.dll"/>
+    <ROW Component="System.Windows.Forms.dll" ComponentId="{BAE5FE92-40C2-4C1B-8D90-F80C3BB1160B}" Directory_="APPDIR" Attributes="0" KeyPath="System.Windows.Forms.dll"/>
+    <ROW Component="System.Xml.Linq.dll" ComponentId="{7C4D365E-5039-4661-A300-E85E6EE092B4}" Directory_="APPDIR" Attributes="0" KeyPath="System.Xml.Linq.dll"/>
+    <ROW Component="System.Xml.dll" ComponentId="{9411531D-9520-4399-BBE4-1CF12E6D0C42}" Directory_="APPDIR" Attributes="0" KeyPath="System.Xml.dll"/>
+    <ROW Component="System.dll" ComponentId="{34524099-BAB6-4E25-95F8-12B61B7AD537}" Directory_="APPDIR" Attributes="0" KeyPath="System.dll"/>
+    <ROW Component="Truck_Scale.exe" ComponentId="{2B1380C8-B83E-4812-B6A2-A8EE9B3F22CD}" Directory_="APPDIR" Attributes="0" KeyPath="Truck_Scale.exe"/>
+    <ROW Component="Truck_Scale.mdb" ComponentId="{73D75F79-9A2A-45AC-BA1D-ECAB3B2FB2D9}" Directory_="APPDIR" Attributes="0" KeyPath="Truck_Scale.mdb" Type="0"/>
+    <ROW Component="adodb.dll" ComponentId="{773B7C10-96D5-45AF-BF9F-F5F282EEF22C}" Directory_="APPDIR" Attributes="0" KeyPath="adodb.dll"/>
+    <ROW Component="microsoft.visualbasic.dll" ComponentId="{4C8C10CE-BA8F-4E06-B741-B49E4B9B6E67}" Directory_="APPDIR" Attributes="0" KeyPath="microsoft.visualbasic.dll"/>
+    <ROW Component="mscorlib.dll" ComponentId="{F7496026-30E1-4446-AC5A-D5646DA3DCC9}" Directory_="APPDIR" Attributes="0" KeyPath="mscorlib.dll"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiFeatsComponent">
+    <ROW Feature="MainFeature" Title="MainFeature" Description="Description" Display="0" Level="1" Directory_="APPDIR" Attributes="0" Components="System.Xml.dll mscorlib.dll System.Core.dll System.Data.DataSetExtensions.dll CrystalDecisions.Web.dll System.Drawing.dll CrystalDecisions.Enterprise.InfoStore.dll System.Web.Extensions.dll System.Data.dll microsoft.visualbasic.dll CrystalDecisions.Shared.dll CrystalDecisions.Windows.Forms.dll System.Xml.Linq.dll System.Configuration.dll CrystalDecisions.Enterprise.Framework.dll CrystalDecisions.ReportSource.dll adodb.dll CrystalDecisions.CrystalReports.Engine.dll System.Deployment.dll CrystalDecisions.Data.AdoDotNetInterop.dll System.Windows.Forms.dll System.dll Truck_Scale.exe Truck_Scale.mdb"/>
+    <ROW Feature="NET_Framework_3.5_SP1" Title=".NET Framework 3.5 SP1" Description=".NET Framework 3.5 SP1" Display="3" Level="1" Attributes="0" Components="NET_Framework_3.5_S"/>
+    <ATTRIBUTE name="CurrentFeature" value="NET_Framework_3.5_SP1"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiFilesComponent">
+    <ROW File="CrystalDecisions.CrystalReports.Engine.dll" Component_="CrystalDecisions.CrystalReports.Engine.dll" FileName="Crysta~7.dll|CrystalDecisions.CrystalReports.Engine.dll" Attributes="0" SourcePath="&lt;ProgramFilesFolder&gt;Business Objects\Common\2.8\managed\CrystalDecisions.CrystalReports.Engine.dll" SelfReg="false" Sequence="18"/>
+    <ROW File="CrystalDecisions.Data.AdoDotNetInterop.dll" Component_="CrystalDecisions.Data.AdoDotNetInterop.dll" FileName="Crysta~8.dll|CrystalDecisions.Data.AdoDotNetInterop.dll" Attributes="0" SourcePath="&lt;ProgramFilesFolder&gt;Business Objects\Common\2.8\managed\CrystalDecisions.Data.AdoDotNetInterop.dll" SelfReg="false" Sequence="20"/>
+    <ROW File="CrystalDecisions.Enterprise.Framework.dll" Component_="CrystalDecisions.Enterprise.Framework.dll" FileName="Crysta~5.dll|CrystalDecisions.Enterprise.Framework.dll" Attributes="0" SourcePath="&lt;WindowsFolder&gt;assembly\GAC\CrystalDecisions.Enterprise.Framework\10.5.3700.0__692fbea5521e1304\CrystalDecisions.Enterprise.Framework.dll" SelfReg="false" Sequence="15"/>
+    <ROW File="CrystalDecisions.Enterprise.InfoStore.dll" Component_="CrystalDecisions.Enterprise.InfoStore.dll" FileName="Crysta~2.dll|CrystalDecisions.Enterprise.InfoStore.dll" Attributes="0" SourcePath="&lt;WindowsFolder&gt;assembly\GAC\CrystalDecisions.Enterprise.InfoStore\10.5.3700.0__692fbea5521e1304\CrystalDecisions.Enterprise.InfoStore.dll" SelfReg="false" Sequence="7"/>
+    <ROW File="CrystalDecisions.ReportSource.dll" Component_="CrystalDecisions.ReportSource.dll" FileName="Crysta~6.dll|CrystalDecisions.ReportSource.dll" Attributes="0" SourcePath="&lt;ProgramFilesFolder&gt;Business Objects\Common\2.8\managed\CrystalDecisions.ReportSource.dll" SelfReg="false" Sequence="16"/>
+    <ROW File="CrystalDecisions.Shared.dll" Component_="CrystalDecisions.Shared.dll" FileName="Crysta~3.dll|CrystalDecisions.Shared.dll" Attributes="0" SourcePath="&lt;ProgramFilesFolder&gt;Business Objects\Common\2.8\managed\CrystalDecisions.Shared.dll" SelfReg="false" Sequence="11"/>
+    <ROW File="CrystalDecisions.Web.dll" Component_="CrystalDecisions.Web.dll" FileName="Crysta~1.dll|CrystalDecisions.Web.dll" Attributes="0" SourcePath="&lt;ProgramFilesFolder&gt;Business Objects\Common\2.8\managed\CrystalDecisions.Web.dll" SelfReg="false" Sequence="5"/>
+    <ROW File="CrystalDecisions.Windows.Forms.dll" Component_="CrystalDecisions.Windows.Forms.dll" FileName="Crysta~4.dll|CrystalDecisions.Windows.Forms.dll" Attributes="0" SourcePath="&lt;ProgramFilesFolder&gt;Business Objects\Common\2.8\managed\CrystalDecisions.Windows.Forms.dll" SelfReg="false" Sequence="12"/>
+    <ROW File="System.Configuration.dll" Component_="System.Configuration.dll" FileName="System~8.dll|System.Configuration.dll" Attributes="0" SourcePath="&lt;WindowsFolder&gt;Microsoft.NET\Framework\v2.0.50727\System.Configuration.dll" SelfReg="false" Sequence="14"/>
+    <ROW File="System.Core.dll" Component_="System.Core.dll" FileName="System~2.dll|System.Core.dll" Attributes="0" SourcePath="&lt;ProgramFilesFolder&gt;Reference Assemblies\Microsoft\Framework\v3.5\System.Core.dll" SelfReg="false" Sequence="3"/>
+    <ROW File="System.Data.DataSetExtensions.dll" Component_="System.Data.DataSetExtensions.dll" FileName="System~3.dll|System.Data.DataSetExtensions.dll" Attributes="0" SourcePath="&lt;ProgramFilesFolder&gt;Reference Assemblies\Microsoft\Framework\v3.5\System.Data.DataSetExtensions.dll" SelfReg="false" Sequence="4"/>
+    <ROW File="System.Data.dll" Component_="System.Data.dll" FileName="System~6.dll|System.Data.dll" Attributes="0" SourcePath="&lt;WindowsFolder&gt;Microsoft.NET\Framework\v2.0.50727\System.Data.dll" SelfReg="false" Sequence="9"/>
+    <ROW File="System.Deployment.dll" Component_="System.Deployment.dll" FileName="System~9.dll|System.Deployment.dll" Attributes="0" SourcePath="&lt;WindowsFolder&gt;Microsoft.NET\Framework\v2.0.50727\System.Deployment.dll" SelfReg="false" Sequence="19"/>
+    <ROW File="System.Drawing.dll" Component_="System.Drawing.dll" FileName="System~4.dll|System.Drawing.dll" Attributes="0" SourcePath="&lt;WindowsFolder&gt;Microsoft.NET\Framework\v2.0.50727\System.Drawing.dll" SelfReg="false" Sequence="6"/>
+    <ROW File="System.Web.Extensions.dll" Component_="System.Web.Extensions.dll" FileName="System~5.dll|System.Web.Extensions.dll" Attributes="0" SourcePath="&lt;ProgramFilesFolder&gt;Reference Assemblies\Microsoft\Framework\v3.5\System.Web.Extensions.dll" SelfReg="false" Sequence="8"/>
+    <ROW File="System.Windows.Forms.dll" Component_="System.Windows.Forms.dll" FileName="Syste~10.dll|System.Windows.Forms.dll" Attributes="0" SourcePath="&lt;WindowsFolder&gt;Microsoft.NET\Framework\v2.0.50727\System.Windows.Forms.dll" SelfReg="false" Sequence="21"/>
+    <ROW File="System.Xml.Linq.dll" Component_="System.Xml.Linq.dll" FileName="System~7.dll|System.Xml.Linq.dll" Attributes="0" SourcePath="&lt;ProgramFilesFolder&gt;Reference Assemblies\Microsoft\Framework\v3.5\System.Xml.Linq.dll" SelfReg="false" Sequence="13"/>
+    <ROW File="System.Xml.dll" Component_="System.Xml.dll" FileName="System~1.dll|System.Xml.dll" Attributes="0" SourcePath="&lt;WindowsFolder&gt;Microsoft.NET\Framework\v2.0.50727\System.Xml.dll" SelfReg="false" Sequence="1"/>
+    <ROW File="System.dll" Component_="System.dll" FileName="System.dll" Attributes="0" SourcePath="&lt;WindowsFolder&gt;Microsoft.NET\Framework\v2.0.50727\System.dll" SelfReg="false" Sequence="22"/>
+    <ROW File="Truck_Scale.exe" Component_="Truck_Scale.exe" FileName="TruckS~1.exe|Truck Scale.exe" Attributes="0" SourcePath="bin\Release\Truck Scale.exe" SelfReg="false" Sequence="23"/>
+    <ROW File="Truck_Scale.mdb" Component_="Truck_Scale.mdb" FileName="TruckS~1.mdb|Truck Scale.mdb" Attributes="0" SourcePath="..\..\Truck Scale.mdb" SelfReg="false" Sequence="24"/>
+    <ROW File="adodb.dll" Component_="adodb.dll" FileName="adodb.dll" Attributes="0" SourcePath="&lt;ProgramFilesFolder&gt;Microsoft Visual Studio 9.0\Visual Studio Tools for Office\PIA\Office11\adodb.dll" SelfReg="false" Sequence="17"/>
+    <ROW File="microsoft.visualbasic.dll" Component_="microsoft.visualbasic.dll" FileName="micros~1.dll|microsoft.visualbasic.dll" Attributes="0" SourcePath="&lt;WindowsFolder&gt;Microsoft.NET\Framework\v2.0.50727\microsoft.visualbasic.dll" SelfReg="false" Sequence="10"/>
+    <ROW File="mscorlib.dll" Component_="mscorlib.dll" FileName="mscorlib.dll" Attributes="0" SourcePath="&lt;WindowsFolder&gt;Microsoft.NET\Framework\v2.0.50727\mscorlib.dll" SelfReg="false" Sequence="2"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.BuildComponent">
+    <ROW BuildKey="DefaultBuild" BuildName="DefaultBuild" BuildOrder="1" BuildType="0" Languages="en" InstallationType="4" PackageType="1" ExtUI="true"/>
+    <ATTRIBUTE name="CurrentBuild" value="DefaultBuild"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.DictionaryComponent">
+    <ROW Path="&lt;AI_DICTS&gt;ui.ail"/>
+    <ROW Path="&lt;AI_DICTS&gt;ui_en.ail"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.DigCertStoreComponent">
+    <ROW DigitalCertificate="LIC.pfx" SignerDescription="[|ProductName]" SignOptions="7" SignTool="0"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.FragmentComponent">
+    <ROW Fragment="CommonUI.aip" Path="&lt;AI_FRAGS&gt;CommonUI.aip"/>
+    <ROW Fragment="PrerequisitesDlg.aip" Path="&lt;AI_THEMES&gt;classic\fragments\PrerequisitesDlg.aip"/>
+    <ROW Fragment="Sequences.aip" Path="&lt;AI_FRAGS&gt;Sequences.aip"/>
+    <ROW Fragment="StaticUIStrings.aip" Path="&lt;AI_FRAGS&gt;StaticUIStrings.aip"/>
+    <ROW Fragment="UI.aip" Path="&lt;AI_THEMES&gt;classic\fragments\UI.aip"/>
+    <ROW Fragment="UserRegistrationDlg.aip" Path="&lt;AI_THEMES&gt;classic\fragments\UserRegistrationDlg.aip"/>
+    <ROW Fragment="Validation.aip" Path="&lt;AI_FRAGS&gt;Validation.aip"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiActionTextComponent">
+    <ROW Action="AI_DownloadPrereq" Description="Downloading prerequisite software" Template="Downloading [1]{[2] completed}" DescriptionLocId="ActionText.Description.AI_DownloadPrereq" TemplateLocId="ActionText.Template.AI_DownloadPrereq"/>
+    <ROW Action="AI_ExtractPrereq" Description="Extracting prerequisite software" Template="Extracting [1]{[2] completed}" DescriptionLocId="ActionText.Description.AI_ExtractPrereq" TemplateLocId="ActionText.Template.AI_ExtractPrereq"/>
+    <ROW Action="AI_InstallPostPrerequisite" Description="Installing prerequisite software" Template="Installing [1]{[2] completed}" DescriptionLocId="ActionText.Description.AI_InstallPrerequisite" TemplateLocId="ActionText.Template.AI_InstallPrerequisite"/>
+    <ROW Action="AI_InstallPrerequisite" Description="Installing prerequisite software" Template="Installing [1]{[2] completed}" DescriptionLocId="ActionText.Description.AI_InstallPrerequisite" TemplateLocId="ActionText.Template.AI_InstallPrerequisite"/>
+    <ROW Action="AI_VerifyPrereq" Description="Verifying prerequisites" Template="[1] was not installed correctly." DescriptionLocId="ActionText.Description.AI_VerifyPrereq" TemplateLocId="ActionText.Template.AI_VerifyPrereq"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiAppSearchComponent">
+    <ROW Property="AI_DOTNET35_CLIENTPROFILE_SEARCH" Signature_="AI_DotNet35ClientProfileSearchSgn" Builds="DefaultBuild"/>
+    <ROW Property="AI_DOTNET35_SEARCH" Signature_="AI_DotNet35SearchSgn" Builds="DefaultBuild"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiBinaryComponent">
+    <ROW Name="Prereq.dll" SourcePath="&lt;AI_CUSTACTS&gt;Prereq.dll"/>
+    <ROW Name="aicustact.dll" SourcePath="&lt;AI_CUSTACTS&gt;aicustact.dll"/>
+    <ROW Name="serval.dll" SourcePath="&lt;AI_CUSTACTS&gt;serval.dll"/>
+    <ROW Name="style2blue_banner.jpg" SourcePath="&lt;AI_THEMES&gt;classic\resources\style2blue-banner.jpg"/>
+    <ROW Name="style7blue_dialog.jpg" SourcePath="&lt;AI_THEMES&gt;classic\resources\style7blue-dialog.jpg"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiControlComponent">
+    <ATTRIBUTE name="FixedSizeBitmaps" value="0"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiControlEventComponent">
+    <ROW Dialog_="WelcomeDlg" Control_="Next" Event="NewDialog" Argument="UserRegistrationDlg" Condition="AI_INSTALL" Ordering="1"/>
+    <ROW Dialog_="MaintenanceTypeDlg" Control_="Back" Event="NewDialog" Argument="MaintenanceWelcomeDlg" Condition="AI_MAINT" Ordering="1"/>
+    <ROW Dialog_="MaintenanceWelcomeDlg" Control_="Next" Event="NewDialog" Argument="MaintenanceTypeDlg" Condition="AI_MAINT" Ordering="2"/>
+    <ROW Dialog_="VerifyReadyDlg" Control_="Back" Event="NewDialog" Argument="PatchWelcomeDlg" Condition="AI_PATCH" Ordering="1"/>
+    <ROW Dialog_="PatchWelcomeDlg" Control_="Next" Event="NewDialog" Argument="VerifyReadyDlg" Condition="AI_PATCH" Ordering="3"/>
+    <ROW Dialog_="UserRegistrationDlg" Control_="Back" Event="NewDialog" Argument="WelcomeDlg" Condition="AI_INSTALL" Ordering="1"/>
+    <ROW Dialog_="UserRegistrationDlg" Control_="Next" Event="NewDialog" Argument="PrerequisitesDlg" Condition="AI_INSTALL AND SERIAL_VALIDATION=&quot;TRUE&quot;" Ordering="4"/>
+    <ROW Dialog_="ExitDialog" Control_="Finish" Event="DoAction" Argument="AI_CleanPrereq" Condition="1" Ordering="4"/>
+    <ROW Dialog_="FatalError" Control_="Finish" Event="DoAction" Argument="AI_CleanPrereq" Condition="1" Ordering="2"/>
+    <ROW Dialog_="UserExit" Control_="Finish" Event="DoAction" Argument="AI_CleanPrereq" Condition="1" Ordering="2"/>
+    <ROW Dialog_="PrerequisitesDlg" Control_="Back" Event="NewDialog" Argument="UserRegistrationDlg" Condition="AI_INSTALL" Ordering="1"/>
+    <ROW Dialog_="PrerequisitesDlg" Control_="Next" Event="NewDialog" Argument="VerifyReadyDlg" Condition="AI_INSTALL" Ordering="1"/>
+    <ROW Dialog_="VerifyReadyDlg" Control_="Back" Event="NewDialog" Argument="PrerequisitesDlg" Condition="AI_INSTALL" Ordering="2"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiCustActComponent">
+    <ROW Action="AI_AppSearchEx" Type="1" Source="Prereq.dll" Target="DoAppSearchEx"/>
+    <ROW Action="AI_CleanPrereq" Type="65" Source="Prereq.dll" Target="CleanPrereq"/>
+    <ROW Action="AI_DOWNGRADE" Type="19" Target="4010"/>
+    <ROW Action="AI_DownloadPrereq" Type="1" Source="Prereq.dll" Target="DownloadPrereq"/>
+    <ROW Action="AI_ExtractPrereq" Type="65" Source="Prereq.dll" Target="ExtractPrereq"/>
+    <ROW Action="AI_InstallPostPrerequisite" Type="1" Source="Prereq.dll" Target="InstallPostPrereq"/>
+    <ROW Action="AI_InstallPrerequisite" Type="65" Source="Prereq.dll" Target="InstallPrereq"/>
+    <ROW Action="AI_PREPARE_UPGRADE" Type="65" Source="aicustact.dll" Target="PrepareUpgrade"/>
+    <ROW Action="AI_RESTORE_LOCATION" Type="65" Source="aicustact.dll" Target="RestoreLocation"/>
+    <ROW Action="AI_STORE_LOCATION" Type="51" Source="ARPINSTALLLOCATION" Target="[APPDIR]"/>
+    <ROW Action="AI_VALID_SERIAL" Type="1" Source="serval.dll" Target="ValidateSerial"/>
+    <ROW Action="AI_VerifyPrereq" Type="1" Source="Prereq.dll" Target="VerifyPrereq"/>
+    <ROW Action="SET_APPDIR" Type="307" Source="APPDIR" Target="[ProgramFilesFolder][Manufacturer]\[ProductName]"/>
+    <ROW Action="SET_SHORTCUTDIR" Type="307" Source="SHORTCUTDIR" Target="[ProgramMenuFolder][ProductName]"/>
+    <ROW Action="SET_TARGETDIR_TO_APPDIR" Type="51" Source="TARGETDIR" Target="[APPDIR]"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiInstExSeqComponent">
+    <ROW Action="AI_DOWNGRADE" Condition="AI_NEWERPRODUCTFOUND AND (UILevel &lt;&gt; 5)" Sequence="210"/>
+    <ROW Action="AI_RESTORE_LOCATION" Condition="APPDIR=&quot;&quot;" Sequence="749"/>
+    <ROW Action="AI_STORE_LOCATION" Condition="Not Installed" Sequence="1501"/>
+    <ROW Action="AI_PREPARE_UPGRADE" Condition="AI_UPGRADE=&quot;No&quot; AND (Not Installed)" Sequence="1399"/>
+    <ROW Action="AI_VALID_SERIAL" Condition="(NOT Installed) AND (UILevel &lt;&gt; 5) AND (ProductID)" Sequence="701"/>
+    <ROW Action="AI_VerifyPrereq" Sequence="1201"/>
+    <ROW Action="AI_AppSearchEx" Sequence="101"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiInstallUISequenceComponent">
+    <ROW Action="AI_RESTORE_LOCATION" Condition="APPDIR=&quot;&quot;" Sequence="749"/>
+    <ROW Action="AI_InstallPrerequisite" Sequence="1283"/>
+    <ROW Action="AI_InstallPostPrerequisite" Sequence="1301"/>
+    <ROW Action="AI_ExtractPrereq" Sequence="1282"/>
+    <ROW Action="AI_DownloadPrereq" Sequence="1281"/>
+    <ROW Action="AI_AppSearchEx" Sequence="101"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiLaunchConditionsComponent">
+    <ROW Condition="(AI_DOTNET35_SEARCH = &quot;#1&quot;) OR (AI_DOTNET35_CLIENTPROFILE_SEARCH = &quot;#1&quot;)" Description="[ProductName] cannot be installed on systems with .NET Framework version smaller than [AI_MINDOTNETVERSION]" DescriptionLocId="AI.LaunchCondition.DotNET" IsPredefined="true" Builds="DefaultBuild"/>
+    <ROW Condition="VersionMsi &gt;= WIMinVersion" Description="[ProductName] cannot be installed on systems with Windows Installer version smaller than [WIMinVersion]" DescriptionLocId="AI.LaunchCondition.WI" IsPredefined="true" Builds="DefaultBuild"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiRegLocatorComponent">
+    <ROW Signature_="AI_DotNet35ClientProfileSearchSgn" Root="2" Key="SOFTWARE\Microsoft\NET Framework Setup\DotNetClient\v3.5" Name="Install" Type="2"/>
+    <ROW Signature_="AI_DotNet35SearchSgn" Root="2" Key="SOFTWARE\Microsoft\NET Framework Setup\NDP\v3.5" Name="Install" Type="2"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiRegsComponent">
+    <ROW Registry="NET_Framework_3.5_S" Root="-1" Key="Software\Caphyon\Advanced Installer\Prereqs\[ProductCode]\[ProductVersion]" Name="NET_Framework_3.5_S" Value="1" Component_="NET_Framework_3.5_S"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiThemeComponent">
+    <ROW ThemeName="classic" ThemeManifestFilePath="&lt;AI_THEMES&gt;classic\classic.ini"/>
+    <ATTRIBUTE name="UsedTheme" value="classic"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.MsiUpgradeComponent">
+    <ROW UpgradeCode="[|UpgradeCode]" VersionMax="[|ProductVersion]" Attributes="1025" ActionProperty="OLDPRODUCTS"/>
+    <ROW UpgradeCode="[|UpgradeCode]" VersionMin="[|ProductVersion]" Attributes="2" ActionProperty="AI_NEWERPRODUCTFOUND"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.PreReqComponent">
+    <ROW PrereqKey="NET_Framework_3.5_S" DisplayName=".NET Framework 3.5 SP1" SetupFileUrl="C:\Documents and Settings\IAEC\Desktop\dotnetfx35_SP1.exe" Location="0" ExactSize="0" MinWin9xVer="47" MinWinNTVer="22" Operator="1" TargetName="dotnetfx35_SP1.exe" Type="1" Feature="NET_Framework_3.5_SP1"/>
+    <ATTRIBUTE name="PrereqsOrder" value="NET_Framework_3.5_S"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.PreReqSearchComponent">
+    <ROW SearchKey="SP" Prereq="NET_Framework_3.5_S" SearchType="9" SearchString="HKLM\SOFTWARE\Microsoft\NET Framework Setup\NDP\v3.5\SP" RefContent="M1" Order="1" Property="PreReqSearch" Platform="1"/>
+  </COMPONENT>
+  <COMPONENT cid="caphyon.advinst.msicomp.SerValComponent">
+    <ROW SerialValidation="SerVal" Template="PIDTemplate" Type="AI_SERVAL_TYPE" ValidateCA="AI_VALID_SERIAL" Serial="882-163~697-400~234-155~579-460~718-971~997-338~448-972~"/>
+  </COMPONENT>
+</DOCUMENT>
